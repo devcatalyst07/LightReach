@@ -44,3 +44,75 @@ You don’t have to ever use `eject`. The curated feature set is suitable for sm
 You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
 
 To learn React, check out the [React documentation](https://reactjs.org/).
+
+<!-- Explanation of Web Application -->
+
+Key Features
+
+Dashboard: Create and configure surveys with customizable frequency
+Projects: View all saved surveys with search functionality
+Alerts: Real-time notifications when surveys are created
+Members: User profile with survey statistics
+Settings: Theme customization (Light/Dark/System)
+Responsive Design: Fully optimized for mobile, tablet, and desktop
+
+Assumptions Made
+
+Survey Questions: Mock questions are used for demonstration. In production, these would come from the QuestionsPanel component.
+User Authentication: Single user context assumed. No login/logout functionality implemented.
+Data Persistence: Survey data is stored in React state (in-memory). In production, this would use a backend API/database.
+Survey Responses: Response count is set to 0 as no actual survey distribution/collection system is implemented.
+Theme Toggle: Theme selection is stored in state but not persisted. Actual dark mode styling would require CSS implementation.
+Navigation: React Router is used with hash-based routing for simplicity.
+
+Design Decisions
+
+Survey Frequency Cost: Always displays "$200/month" for "Weekly" runs as a placeholder. Dynamic pricing calculation would be needed for other frequencies.
+Alert Timestamps: Notifications show full date/time format for clarity.
+Mobile Navigation: Sidebar converts to horizontal icon-only menu on mobile for space efficiency.
+Form Validation: Survey name is required to enable the "Finish & save" button (trimmed whitespace check).
+
+What I'd Improve With More Time
+Functionality
+
+Backend Integration: Connect to REST API for data persistence
+Real Question Management: Allow users to add/edit/ questions dynamically
+Survey Distribution: Implement survey sending and response collection
+Advanced Filtering: Add date range, status, and frequency filters in Projects
+Bulk Actions: Select multiple surveys for batch operations
+Export/Import: CSV/JSON export for survey data
+
+User Experience
+
+Dark Mode Implementation: Full CSS theme switching with localStorage persistence
+Search Optimization: Debounced search with highlighted results
+Pagination: Handle large survey lists efficiently
+Toast Notifications: Non-blocking notifications instead of modal
+Keyboard Shortcuts: Quick navigation and actions
+Undo/Redo: For survey edits and deletions
+
+Technical
+
+TypeScript Strictness: Eliminate any types with proper interfaces
+State Management: Implement Redux/Zustand for complex state
+Unit Tests: Jest/React Testing Library for components
+E2E Tests: Cypress/Playwright for user flows
+Accessibility: ARIA labels, keyboard navigation, screen reader support
+Performance: React.memo, useMemo, useCallback optimizations
+Error Handling: Global error boundaries and user-friendly error messages
+
+Design
+
+Loading States: Skeletons for async operations
+Empty States: Better illustrations and CTAs
+Animations: Smooth transitions and micro-interactions
+Charts/Analytics: Visual survey response data
+Multi-language: i18n support
+
+Technologies Used
+
+React 18 with TypeScript
+React Router for navigation
+Lucide React for icons
+Tailwind CSS for styling (utility classes)
+Create React App as build tool
