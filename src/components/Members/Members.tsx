@@ -8,10 +8,10 @@ interface MembersProps {
 export const Members: React.FC<MembersProps> = ({ totalSurveys }) => {
   // Mock user data - replace with actual user data
   const user = {
-    name: 'John Doe',
-    email: 'john.doe@example.com',
+    name: 'Jonathan Tweneboah',
+    email: 'jonathan.tweneboah@gmail.com',
     role: 'Admin',
-    joinedDate: 'January 15, 2024',
+    joinedDate: 'January 15, 2025',
     avatar: null
   };
 
